@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+Disallow: /account/
+Disallow: /seller/
+Disallow: /brand/
+Disallow: /creator/
+Disallow: /admin/
+Disallow: /developer/
+Disallow: /site/*/login
+Disallow: /site/*/account
+Disallow: /site/*/admin
+Disallow: /site/*/checkout
+Disallow: /site/*/order/
+
+Sitemap: https://mworigin.com/sitemap.xml
