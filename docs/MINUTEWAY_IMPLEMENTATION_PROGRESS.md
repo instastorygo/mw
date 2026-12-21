@@ -17,8 +17,8 @@
 - Phase 1 external Brand registration/verification, separate Brand login, Seller-linked
   Brand access, canonical product selection and shared campaign/product IDs were
   verified before this work in the isolated development environment.
-- Isolated development database:
-  `/root/.copilot/session-state/504aba931c2f4a6daf9ff87e0d9e4ded/files/minuteway-phase1-dev.db`
+- An isolated development database was used for local acceptance; the runtime database and
+  acceptance data are intentionally excluded from the repository transfer.
 - Current Alembic revision: `collab002 (head)`. The additive deliverable lineage
   migration was applied only to the isolated development database; no production
   database was migrated.

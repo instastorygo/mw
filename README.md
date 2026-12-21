@@ -6,6 +6,13 @@ MinuteWay is a greenfield, full-stack **B2B + B2C discovery and commerce platfor
 
 This repository is a clean rebuild. It does **not** reuse the previous MinuteWay frontend, backend, database schema or demo data.
 
+The product has separate Seller Commerce, Brand marketing and Creator experiences sharing
+MinuteWay identities and authorized canonical business/product/campaign records. See
+[`PROJECT_HANDOVER.md`](PROJECT_HANDOVER.md) for the current implementation status, setup,
+migrations, deployment notes, known gaps and next steps. That handover distinguishes locally
+implemented and tested work from external provider and production configuration that remains
+unverified.
+
 ---
 
 ## What MinuteWay is — and is not
@@ -128,6 +135,19 @@ This repository is a clean rebuild. It does **not** reuse the previous MinuteWay
 - Integration monitoring for sync status, mapped products and leads.
 - App review: approve, reject, suspend.
 - Audit log of moderation and account actions.
+
+### Brand and Creator workspaces
+
+- Separate Brand registration/login and marketing workspace, with external Brand verification and
+  Seller-linked access to authorized existing business and product records.
+- Campaigns, creator invitations/applications, collaboration agreements/status and deliverable
+  review. Revision requests create linked deliverable versions and preserve prior submissions.
+- Creator registration/login on the shared MinuteWay identity, creator profiles and discovery,
+  public portfolios, feed posts/Reels/Stories, private uploads, audience visibility, moderation,
+  likes, comments, follows, reports, blocks and appeals.
+- Instagram OAuth is a configuration-gated foundation only. Real Meta credentials, permissions,
+  callback and KMS configuration have not been verified; no connection or provider metrics are
+  claimed.
 
 ---
 
